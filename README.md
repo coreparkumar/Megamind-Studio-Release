@@ -11,7 +11,7 @@ Your Offline Content Marketing Studio
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME/YOUR_REPO/releases/tag/v1.0.0">
+  <a href="https://github.com/coreparkumar/Megamind-Studio-Release/releases/download/Local-Marketing-Content-Studio/Megamind-Studio-V1.exe">
     <img src="https://img.shields.io/badge/Download-Megamind--Studio--V1.exe-brightgreen?style=for-the-badge&logo=windows" alt="Download Executable" />
   </a>
 </p>
